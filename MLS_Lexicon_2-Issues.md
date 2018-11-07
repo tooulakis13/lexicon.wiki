@@ -1,2 +1,5 @@
-Issue with importing CSV file.
-Possible solution: Upload the file on the server and delete it after processing.
+1) Issue with importing CSV file. --> Fixed
+
+2) Select All checkbox does not selects anything in Database Manager page. --> Pending
+
+3) 
